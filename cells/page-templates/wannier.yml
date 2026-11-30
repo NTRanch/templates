@@ -1,0 +1,13 @@
+_min_version: "0.1.0"
+fold:
+  source_repo: NTRanch/page-templates
+  source_head: fb7e497db1bf7edf671ef7ea055324ee8b91d471
+  folded_on: 2026-11-30
+  classification: NSFW-side placement (NTRanch lane) per Owner ruling 2026-11-30
+    14:00 PT — the source tree carries an explicit nsfw/ subtree and is
+    unclassified NTRanch-origin material, which Bloch law defaults to the
+    NSFW side; it therefore folds here, not into qompassai/wannier.
+  note: Verbatim fold of the standalone template repo into the NTRanch
+    templates aggregator (Owner order 2026-11-30). Template files live under
+    template/, byte-identical to the source repo tree at the recorded HEAD.
+questions: {}
