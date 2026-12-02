@@ -13,6 +13,13 @@ Folded cells are registered in `catalogue.yml` (each ref pinned to the commit
 that introduced the cell). The full fold record is kept with the estate's records
 (wannier template-fold record, NTRanch-side section).
 
-## Cells
+<div align="center">
+
+<details>
+<summary><strong>Cells</strong></summary>
 
 - `cells/page-templates` — folded from NTRanch/page-templates @ fb7e497db1bf7edf671ef7ea055324ee8b91d471
+
+</details>
+
+</div>
